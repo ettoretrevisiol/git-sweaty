@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:50:14.335869+00:00",
+  "generated_at": "2026-12-01T22:10:12.083378+00:00",
   "years": {
     "2021": {
       "Run": {
@@ -9217,6 +9217,15 @@
           "distance": 35492.41015625,
           "elevation_gain": 0.0,
           "moving_time": 4220.443992614746
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "25253634888"
+          ],
+          "count": 1,
+          "distance": 30840.2109375,
+          "elevation_gain": 0.0,
+          "moving_time": 3426.7209639549255
         }
       },
       "WeightTraining": {
@@ -9462,6 +9471,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3465.9619140625
+        },
+        "2026-11-30": {
+          "activity_ids": [
+            "25248561525"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1419.89501953125
         }
       },
       "backcountry_skiing": {
