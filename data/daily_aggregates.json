@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:10:12.083378+00:00",
+  "generated_at": "2026-12-03T03:23:07.178450+00:00",
   "years": {
     "2021": {
       "Run": {
@@ -9480,6 +9480,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1419.89501953125
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "25265205737"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2626.56103515625
         }
       },
       "backcountry_skiing": {

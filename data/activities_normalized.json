@@ -13687,5 +13687,18 @@
     "start_date_local": "2026-12-01T08:36:31",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25265205737",
+    "moving_time": 2626.56103515625,
+    "name": "WattsUpAI W49 Wed - Strength A",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-02T08:47:15",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
