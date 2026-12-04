@@ -9485,6 +9485,15 @@
       "type": "WeightTraining",
       "url": "https://connect.garmin.com/modern/activity/25265205737",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 8,
+      "name": "Tacx - WattsUpAI W49 Thu - 4x4min Z5 265W",
+      "subtype": "indoor_cycling",
+      "type": "VirtualRide",
+      "url": "https://connect.garmin.com/modern/activity/25276024475",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -18713,6 +18722,15 @@
           "distance": 30840.2109375,
           "elevation_gain": 0.0,
           "moving_time": 3426.7209639549255
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "25276024475"
+          ],
+          "count": 1,
+          "distance": 25612.759765625,
+          "elevation_gain": 0.0,
+          "moving_time": 3003.5130014419556
         }
       },
       "WeightTraining": {
@@ -19103,7 +19121,7 @@
       }
     }
   },
-  "generated_at": "2026-12-03T03:23:07.192729+00:00",
+  "generated_at": "2026-12-04T04:56:23.426524+00:00",
   "other_bucket": "OtherSports",
   "repo": "ettoretrevisiol/git-sweaty",
   "source": "garmin",
