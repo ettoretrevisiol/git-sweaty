@@ -13726,5 +13726,31 @@
     "start_date_local": "2026-12-05T11:01:54",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 64500.109375,
+    "elevation_gain": 91.0,
+    "id": "25310064673",
+    "moving_time": 8322.0830078125,
+    "name": "Milano - Rosate - Robecco",
+    "raw_activity_type": "road_biking",
+    "raw_type": "road_biking",
+    "start_date_local": "2026-12-06T11:22:00",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 16054.6103515625,
+    "elevation_gain": 619.3000000119209,
+    "id": "25320235278",
+    "moving_time": 12120.0,
+    "name": "Sormano Hiking",
+    "raw_activity_type": "hiking",
+    "raw_type": "hiking",
+    "start_date_local": "2026-12-07T10:35:22",
+    "type": "Hike",
+    "year": 2026
   }
 ]
