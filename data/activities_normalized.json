@@ -13746,11 +13746,24 @@
     "elevation_gain": 619.3000000119209,
     "id": "25320235278",
     "moving_time": 12120.0,
-    "name": "Sormano Hiking",
+    "name": "Colma di Sormano - San Primo",
     "raw_activity_type": "hiking",
     "raw_type": "hiking",
     "start_date_local": "2026-12-07T10:35:22",
     "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 33758.26953125,
+    "elevation_gain": 0.0,
+    "id": "25330149176",
+    "moving_time": 3795.5009765625,
+    "name": "Tacx - WattsUpAI W50 Tue - 4x8 Z4",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-08T11:49:23",
+    "type": "VirtualRide",
     "year": 2026
   }
 ]
