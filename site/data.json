@@ -9530,6 +9530,24 @@
       "type": "VirtualRide",
       "url": "https://connect.garmin.com/modern/activity/25330149176",
       "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 18,
+      "name": "Yoga",
+      "subtype": "yoga",
+      "type": "Yoga",
+      "url": "https://connect.garmin.com/modern/activity/25334019307",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 8,
+      "name": "WattsUpAI W50 Wed - Strength A",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/25339860458",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -19066,6 +19084,26 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2626.56103515625
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "25339860458"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3729.06494140625
+        }
+      },
+      "Yoga": {
+        "2026-12-08": {
+          "activity_ids": [
+            "25334019307"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1593.81298828125
         }
       },
       "backcountry_skiing": {
@@ -19193,7 +19231,7 @@
       }
     }
   },
-  "generated_at": "2026-12-08T15:07:09.270125+00:00",
+  "generated_at": "2026-12-09T17:35:03.726666+00:00",
   "other_bucket": "OtherSports",
   "repo": "ettoretrevisiol/git-sweaty",
   "source": "garmin",
@@ -19246,6 +19284,10 @@
       "accent": "#ff8a5b",
       "label": "Other Workout"
     },
+    "Yoga": {
+      "accent": "#f15bb5",
+      "label": "Yoga"
+    },
     "backcountry_skiing": {
       "accent": "#f15bb5",
       "label": "Backcountry skiing"
@@ -19296,6 +19338,7 @@
     "Walk",
     "WeightTraining",
     "Workout",
+    "Yoga",
     "mountaineering",
     "resort_skiing",
     "backcountry_skiing",

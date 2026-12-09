@@ -13765,5 +13765,31 @@
     "start_date_local": "2026-12-08T11:49:23",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25334019307",
+    "moving_time": 1593.81298828125,
+    "name": "Yoga",
+    "raw_activity_type": "yoga",
+    "raw_type": "yoga",
+    "start_date_local": "2026-12-08T18:25:18",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25339860458",
+    "moving_time": 3729.06494140625,
+    "name": "WattsUpAI W50 Wed - Strength A",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-09T08:56:47",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
