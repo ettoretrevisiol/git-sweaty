@@ -13791,5 +13791,18 @@
     "start_date_local": "2026-12-09T08:56:47",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 32588.619140625,
+    "elevation_gain": 0.0,
+    "id": "25350393692",
+    "moving_time": 3670.095993041992,
+    "name": "Tacx - WattsUpAI W50 Thu - 4x8 Z4",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-10T09:09:45",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
