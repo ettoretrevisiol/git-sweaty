@@ -13804,5 +13804,18 @@
     "start_date_local": "2026-12-10T09:09:45",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 8015.9599609375,
+    "elevation_gain": 3.7200000286102295,
+    "id": "25360116041",
+    "moving_time": 2831.3319702148438,
+    "name": "Milan Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-11T08:42:50",
+    "type": "Run",
+    "year": 2026
   }
 ]
