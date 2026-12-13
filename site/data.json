@@ -9575,6 +9575,15 @@
       "type": "Ride",
       "url": "https://connect.garmin.com/modern/activity/25373286166",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 11,
+      "name": "Tacx - WattsUpAI W50 Sun - 3x5 Z3 in Z2 (indoor 50)",
+      "subtype": "indoor_cycling",
+      "type": "VirtualRide",
+      "url": "https://connect.garmin.com/modern/activity/25381171199",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -18877,6 +18886,15 @@
           "distance": 32588.619140625,
           "elevation_gain": 0.0,
           "moving_time": 3670.095993041992
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "25381171199"
+          ],
+          "count": 1,
+          "distance": 24929.529296875,
+          "elevation_gain": 0.0,
+          "moving_time": 3000.4740142822266
         }
       },
       "WeightTraining": {
@@ -19287,7 +19305,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T19:12:14.417256+00:00",
+  "generated_at": "2026-12-13T18:46:43.063099+00:00",
   "other_bucket": "OtherSports",
   "repo": "ettoretrevisiol/git-sweaty",
   "source": "garmin",

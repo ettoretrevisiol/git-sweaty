@@ -13830,5 +13830,18 @@
     "start_date_local": "2026-12-12T11:22:32",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 24929.529296875,
+    "elevation_gain": 0.0,
+    "id": "25381171199",
+    "moving_time": 3000.4740142822266,
+    "name": "Tacx - WattsUpAI W50 Sun - 3x5 Z3 in Z2 (indoor 50)",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-13T11:04:11",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
