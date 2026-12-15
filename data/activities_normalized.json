@@ -13869,5 +13869,31 @@
     "start_date_local": "2026-12-14T19:19:30",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 32320.9296875,
+    "elevation_gain": 0.0,
+    "id": "25400232560",
+    "moving_time": 3641.122024536133,
+    "name": "Tacx - WattsUpAI W51 Tue - 4x8 Z4 245W",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-15T08:07:45",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25406428994",
+    "moving_time": 1876.759033203125,
+    "name": "Yoga",
+    "raw_activity_type": "yoga",
+    "raw_type": "yoga",
+    "start_date_local": "2026-12-15T19:18:01",
+    "type": "Yoga",
+    "year": 2026
   }
 ]
