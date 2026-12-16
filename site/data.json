@@ -9620,6 +9620,15 @@
       "type": "Yoga",
       "url": "https://connect.garmin.com/modern/activity/25406428994",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 9,
+      "name": "WattsUpAI W51 Wed - Strength A",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/25411765166",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -19221,6 +19230,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1864.56201171875
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "25411765166"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3750.533935546875
         }
       },
       "Yoga": {
@@ -19377,7 +19395,7 @@
       }
     }
   },
-  "generated_at": "2026-12-15T23:59:17.741102+00:00",
+  "generated_at": "2026-12-16T15:00:54.854484+00:00",
   "other_bucket": "OtherSports",
   "repo": "ettoretrevisiol/git-sweaty",
   "source": "garmin",
