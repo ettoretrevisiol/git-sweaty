@@ -13908,5 +13908,31 @@
     "start_date_local": "2026-12-16T09:08:13",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 6052.0,
+    "elevation_gain": 6.379999995231628,
+    "id": "25416568595",
+    "moving_time": 2159.5039958953857,
+    "name": "Milan Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-16T18:12:06",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 29904.279296875,
+    "elevation_gain": 0.0,
+    "id": "25422059999",
+    "moving_time": 3464.950984954834,
+    "name": "Tacx - WattsUpAI W51 Thu - 5x4min Z5 265W",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-17T09:27:56",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
