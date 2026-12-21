@@ -13973,5 +13973,31 @@
     "start_date_local": "2026-12-19T11:29:19",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 29964.4296875,
+    "elevation_gain": 0.0,
+    "id": "25451339515",
+    "moving_time": 3598.47802734375,
+    "name": "Tacx - WattsUpAI W51 Sun - Z2 + 2x10 Z3 indoor 60",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-20T10:34:34",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25460550760",
+    "moving_time": 2312.424072265625,
+    "name": "WattsUpAI W52 Mon - Core only (a",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-21T10:02:00",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
