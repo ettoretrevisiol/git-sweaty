@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:28:08.585225+00:00",
+  "generated_at": "2026-12-22T10:57:44.676339+00:00",
   "years": {
     "2021": {
       "Run": {
@@ -8614,6 +8614,15 @@
           "distance": 6052.0,
           "elevation_gain": 6.379999995231628,
           "moving_time": 2159.5039958953857
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "25462244775"
+          ],
+          "count": 1,
+          "distance": 5192.52978515625,
+          "elevation_gain": 9.019999999552965,
+          "moving_time": 1850.4379959106445
         }
       },
       "VirtualRide": {
@@ -9364,6 +9373,15 @@
           "distance": 29964.4296875,
           "elevation_gain": 0.0,
           "moving_time": 3598.47802734375
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "25470085215"
+          ],
+          "count": 1,
+          "distance": 32415.740234375,
+          "elevation_gain": 0.0,
+          "moving_time": 3668.865005493164
         }
       },
       "WeightTraining": {
