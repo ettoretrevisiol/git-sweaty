@@ -14038,5 +14038,31 @@
     "start_date_local": "2026-12-23T09:50:49",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 20832.560546875,
+    "elevation_gain": 0.0,
+    "id": "25490087533",
+    "moving_time": 2280.9960021972656,
+    "name": "Tacx - WattsUpAI W52 Thu - 5x4min Z5 265W",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-24T07:38:04",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 8466.25,
+    "elevation_gain": 0.0,
+    "id": "25490184147",
+    "moving_time": 993.5269958376884,
+    "name": "Tacx - WattsUpAI W52 Thu - part 2: 2x4min Z5 265W (after crash)",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2026-12-24T08:20:54",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
