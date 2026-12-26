@@ -14064,5 +14064,18 @@
     "start_date_local": "2026-12-24T08:20:54",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 56715.23828125,
+    "elevation_gain": 502.0,
+    "id": "25500870997",
+    "moving_time": 7079.98095703125,
+    "name": "Ara - Faedis - Buja",
+    "raw_activity_type": "road_biking",
+    "raw_type": "road_biking",
+    "start_date_local": "2026-12-25T10:28:27",
+    "type": "Ride",
+    "year": 2026
   }
 ]
