@@ -14077,5 +14077,18 @@
     "start_date_local": "2026-12-25T10:28:27",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 103673.9765625,
+    "elevation_gain": 1025.0,
+    "id": "25510313337",
+    "moving_time": 12825.209045410156,
+    "name": "Ara - Magredis - Tarcento - San Daniele",
+    "raw_activity_type": "road_biking",
+    "raw_type": "road_biking",
+    "start_date_local": "2026-12-26T09:47:13",
+    "type": "Ride",
+    "year": 2026
   }
 ]

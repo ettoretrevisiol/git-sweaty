@@ -9746,6 +9746,15 @@
       "type": "Ride",
       "url": "https://connect.garmin.com/modern/activity/25500870997",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 9,
+      "name": "Ara - Magredis - Tarcento - San Daniele",
+      "subtype": "road_biking",
+      "type": "Ride",
+      "url": "https://connect.garmin.com/modern/activity/25510313337",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -18351,6 +18360,15 @@
           "distance": 56715.23828125,
           "elevation_gain": 502.0,
           "moving_time": 7079.98095703125
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "25510313337"
+          ],
+          "count": 1,
+          "distance": 103673.9765625,
+          "elevation_gain": 1025.0,
+          "moving_time": 12825.209045410156
         }
       },
       "Run": {
@@ -19613,7 +19631,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T10:46:59.651883+00:00",
+  "generated_at": "2026-12-27T10:55:32.382878+00:00",
   "other_bucket": "OtherSports",
   "repo": "ettoretrevisiol/git-sweaty",
   "source": "garmin",
