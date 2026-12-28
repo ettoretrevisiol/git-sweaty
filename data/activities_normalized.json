@@ -14090,5 +14090,44 @@
     "start_date_local": "2026-12-26T09:47:13",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 18462.810546875,
+    "elevation_gain": 724.2199999988079,
+    "id": "25523231075",
+    "moving_time": 14289.0,
+    "name": "Monte Festa",
+    "raw_activity_type": "hiking",
+    "raw_type": "hiking",
+    "start_date_local": "2026-12-27T11:08:58",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25525260496",
+    "moving_time": 1976.1669921875,
+    "name": "Yoga",
+    "raw_activity_type": "yoga",
+    "raw_type": "yoga",
+    "start_date_local": "2026-12-27T18:57:47",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 5173.56005859375,
+    "elevation_gain": 51.00999999977648,
+    "id": "25531454163",
+    "moving_time": 1877.6320114135742,
+    "name": "Tricesimo Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-28T12:39:44",
+    "type": "Run",
+    "year": 2026
   }
 ]
