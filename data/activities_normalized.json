@@ -14129,5 +14129,31 @@
     "start_date_local": "2026-12-28T12:39:44",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25535617222",
+    "moving_time": 1931.198974609375,
+    "name": "WattsUpAI W53 Mon - Core only (r",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-28T18:35:37",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 73557.59375,
+    "elevation_gain": 531.0,
+    "id": "25542573981",
+    "moving_time": 9155.742919921875,
+    "name": "Tricesimo Road Cycling",
+    "raw_activity_type": "road_biking",
+    "raw_type": "road_biking",
+    "start_date_local": "2026-12-29T09:54:50",
+    "type": "Ride",
+    "year": 2026
   }
 ]
