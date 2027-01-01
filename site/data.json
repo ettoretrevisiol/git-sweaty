@@ -19757,7 +19757,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T11:52:48.819650+00:00",
+  "generated_at": "2027-01-01T12:04:54.144974+00:00",
   "other_bucket": "OtherSports",
   "repo": "ettoretrevisiol/git-sweaty",
   "source": "garmin",
@@ -19886,6 +19886,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
