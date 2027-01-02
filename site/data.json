@@ -9818,6 +9818,15 @@
       "type": "WeightTraining",
       "url": "https://connect.garmin.com/modern/activity/25564180518",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 10,
+      "name": "Dobbiaco - San Candido",
+      "subtype": "cross_country_skiing_ws",
+      "type": "cross_country_skiing_ws",
+      "url": "https://connect.garmin.com/modern/activity/25577235924",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -19755,9 +19764,22 @@
           "moving_time": 12727.0
         }
       }
+    },
+    "2027": {
+      "cross_country_skiing_ws": {
+        "2027-01-01": {
+          "activity_ids": [
+            "25577235924"
+          ],
+          "count": 1,
+          "distance": 12282.490234375,
+          "elevation_gain": 164.5600000023842,
+          "moving_time": 7451.0
+        }
+      }
     }
   },
-  "generated_at": "2027-01-01T12:04:54.144974+00:00",
+  "generated_at": "2027-01-02T11:02:50.103476+00:00",
   "other_bucket": "OtherSports",
   "repo": "ettoretrevisiol/git-sweaty",
   "source": "garmin",
@@ -19826,6 +19848,10 @@
       "accent": "#72efdd",
       "label": "Boating v2"
     },
+    "cross_country_skiing_ws": {
+      "accent": "#00bbf9",
+      "label": "Cross country skiing ws"
+    },
     "indoor_climbing": {
       "accent": "#9b5de5",
       "label": "Indoor climbing"
@@ -19873,7 +19899,8 @@
     "indoor_climbing",
     "kayaking_v2",
     "resort_skiing_snowboarding_ws",
-    "snow_shoe_ws"
+    "snow_shoe_ws",
+    "cross_country_skiing_ws"
   ],
   "units": {
     "distance": "km",

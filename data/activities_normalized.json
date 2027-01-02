@@ -14181,5 +14181,18 @@
     "start_date_local": "2026-12-31T10:04:11",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 12282.490234375,
+    "elevation_gain": 164.5600000023842,
+    "id": "25577235924",
+    "moving_time": 7451.0,
+    "name": "Dobbiaco - San Candido",
+    "raw_activity_type": "cross_country_skiing_ws",
+    "raw_type": "cross_country_skiing_ws",
+    "start_date_local": "2027-01-01T10:21:46",
+    "type": "cross_country_skiing_ws",
+    "year": 2027
   }
 ]
